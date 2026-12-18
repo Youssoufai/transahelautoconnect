@@ -2,9 +2,9 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Product;
 use Illuminate\Http\Request;
 use Illuminate\Validation\Rule;
-use App\Models\Product;
 
 class InventoryController extends Controller
 {
@@ -111,7 +111,7 @@ class InventoryController extends Controller
             ->with('success', 'Product deleted successfully.');
     }
 
-    protected function rules(Product $product = null): array
+    protected function rules(?Product $product = null): array
     {
         return [
             'name' => ['required', 'string', 'max:255'],

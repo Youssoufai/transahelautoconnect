@@ -1,8 +1,8 @@
 <?php
 
 use App\Http\Controllers\AttendanceController;
-use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\InventoryController;
+use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\UserController;
 use App\Models\Product;
 use Illuminate\Support\Facades\Route;
